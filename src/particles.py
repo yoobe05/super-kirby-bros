@@ -38,7 +38,7 @@ class Particle:
         g = max(0, min(255, self.color[1]))
         b = max(0, min(255, self.color[2]))
         ps = pygame.Surface((s * 2, s * 2), pygame.SRCALPHA)
-        pygame.draw.circle(ps, (r, g, b, alpha), (s, s), s)
+        pygame.draw.circle(ps, (int(r), int(g), int(b), int(alpha)), (s, s), s)
         surface.blit(ps, (sx - s, sy - s))
 
 

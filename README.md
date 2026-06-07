@@ -11,7 +11,7 @@ Jeu de plateforme 2D développé avec Python et Pygame, inspiré des univers de 
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/waeladawi/super-kirby-bros.git
+git clone https://github.com/yoobe05/super-kirby-bros.git
 cd super-kirby-bros
 
 # 2. (Optionnel) Créer un environnement virtuel
